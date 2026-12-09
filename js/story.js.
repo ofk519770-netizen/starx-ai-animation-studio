@@ -1,0 +1,22 @@
+console.log("StarX Story Loaded");
+
+export function createStory(prompt) {
+  return {
+    title: "Cerita Horor Kampung",
+    description: prompt,
+    scenes: [
+      {
+        title: "Malam di Kampung",
+        narration: "Malam itu suasana kampung sangat sunyi."
+      },
+      {
+        title: "Suara Misterius",
+        narration: "Tiba-tiba terdengar suara langkah dari belakang rumah."
+      },
+      {
+        title: "Penampakan",
+        narration: "Sosok hitam terlihat berdiri di bawah pohon tua."
+      }
+    ]
+  };
+}
