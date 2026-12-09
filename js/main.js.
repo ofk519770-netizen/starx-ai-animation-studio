@@ -1,0 +1,47 @@
+import { speak } from "./audio.js";
+import { createStory } from "./story.js";
+
+console.log("StarX AI Animation Studio Ready");
+
+document.addEventListener("DOMContentLoaded", () => {
+  const previewButton = document.querySelector("#preview");
+  const stopButton = document.querySelector("#stop");
+  const promptInput = document.querySelector("#prompt");
+
+  let currentScene = 0;
+  let story = null;
+
+  if (!previewButton || !promptInput) {
+    console.error("Tombol atau input tidak ditemukan.");
+    return;
+  }
+
+  previewButton.addEventListener("click", () => {
+    const prompt = promptInput.value.trim();
+
+    if (!prompt) {
+      alert("Masukkan cerita terlebih dahulu!");
+      return;
+    }
+
+    story = createStory(prompt);
+    currentScene = 0;
+
+    function playScene() {
+      if (currentScene >= story.scenes.length) return;
+
+      const scene = story.scenes[currentScene];
+      alert(scene.title + "\n\n" + scene.narration);
+      speak(scene.narration);
+      currentScene++;
+    }
+
+    playScene();
+  });
+
+  if (stopButton) {
+    stopButton.addEventListener("click", () => {
+      window.speechSynthesis.cancel();
+    });
+  }
+});
