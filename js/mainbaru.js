@@ -10,6 +10,7 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   playButton.addEventListener("click", function () {
+    alert("TOMBOL PREVIEW DIKLIK!");
     const prompt = document.querySelector("textarea, input");
 
     if (!prompt || !prompt.value.trim()) {
