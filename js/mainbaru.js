@@ -1,5 +1,5 @@
+alert("STARX JAVASCRIPT AKTIF!");
 console.log("StarX Animation Studio Ready");
-
 document.addEventListener("DOMContentLoaded", function () {
   const playButton = document.getElementById("btnPlay");
   const stopButton = document.getElementById("btnStop");
