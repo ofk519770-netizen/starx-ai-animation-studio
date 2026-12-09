@@ -1,9 +1,8 @@
 console.log("StarX Story Loaded");
 
-export function createStory(prompt) {
+window.createStory = function(prompt) {
   return {
     title: "Cerita Horor Kampung",
-    description: prompt,
     scenes: [
       {
         title: "Malam di Kampung",
@@ -19,4 +18,4 @@ export function createStory(prompt) {
       }
     ]
   };
-}
+};
