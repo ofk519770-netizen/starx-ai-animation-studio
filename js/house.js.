@@ -1,0 +1,10 @@
+console.log("StarX House Loaded");
+
+const house = {
+  name: "Rumah Tua",
+  type: "Kampung Horror",
+  atmosphere: "Dark",
+  location: "Indonesian Village"
+};
+
+export default house;
