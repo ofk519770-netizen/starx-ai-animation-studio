@@ -2,7 +2,8 @@ console.log("StarX Story Loaded");
 
 window.createStory = function(prompt) {
   return {
-    title: "Cerita Horor Kampung",
+alert("Jumlah adegan: " + story.scenes.length);
+    title: "Cerita Horor Kampung"
     scenes: [
       {
         title: "Malam di Kampung",
