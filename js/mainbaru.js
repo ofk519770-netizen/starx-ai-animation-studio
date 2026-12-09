@@ -19,7 +19,8 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
     const story = window.createStory(prompt.value);
-
+console.log("HASIL CERITA:", story);
+alert("CERITA BERHASIL DIBUAT!");
     let index = 0;
 
     function playScene() {
