@@ -1,27 +1,42 @@
+
 <!DOCTYPE html>
-<html lang="id"><head><meta charset="utf-8"><title>Kacaurus Studio</title>
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="css/style.css"></head>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>StarX AI Animation Studio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+</head>
 <body>
-<canvas id="stage" width="1080" height="1920"></canvas>
-<div id="ui">
- <button id="btnPlay">▶ Preview</button>
- <button id="btnRec">⏺ Rekam &amp; Ekspor</button>
- <button id="btnStop">■ Stop</button>
- <label><input type="checkbox" id="tts" checked> Suara dialog (TTS)</label>
-</div>
-<div id="status">Siap. Klik Preview (klik pertama mengaktifkan audio).</div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="js/characters.js"></script>
-<script src="js/house.js"></script>
-<script src="js/audio.js"></script>
-<script src="js/story.js"></script>
-<script src="js/main.js"></script>
-</body></html>
-<div id="ui">
- <textarea id="prompt" placeholder="Tulis cerita horor kampung di sini..."></textarea>
- <div id="ui">
-  <textarea id="prompt" placeholder="Tulis cerita horor kampung di sini..."></textarea>
-  <button id="btnPlay">▶ Preview</button>
-  <button id="btnRec">⏺ Rekam & Ekspor</button>
-  <button id="btnStop">■ Stop</button>
+
+  <canvas id="stage" width="1080" height="1920"></canvas>
+
+  <div id="ui">
+    <h2>StarX AI Animation Studio</h2>
+
+    <textarea
+      id="prompt"
+      placeholder="Tulis cerita horor kampung di sini..."
+    ></textarea>
+
+    <button id="btnPlay">▶ Preview</button>
+    <button id="btnRec">⏺ Rekam &amp; Ekspor</button>
+    <button id="btnStop">■ Stop</button>
+
+    <label>
+      <input type="checkbox" id="tts" checked>
+      Suara dialog (TTS)
+    </label>
+  </div>
+
+  <div id="status">Siap. Masukkan cerita lalu tekan Preview.</div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/characters.js"></script>
+  <script src="js/house.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/story.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>
